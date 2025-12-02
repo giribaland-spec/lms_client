@@ -1,40 +1,122 @@
-/* index.css */
-span{
-    color: grey;
+
+.container{
+    height: 600px;
+    background-color: pink;
+    border: 2px solid black;
+    border-style: dotted;
+    margin:10px 10px 10px 10px;
+    padding:100px;
+    display :flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    background-image: url(assets/nancy.jpg) ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+   
+     
+form{
+    border: 4px solid black;
+    border-style: double;
+    border-radius: 10px;
+    padding: 20px;
+    display: inline-block;
+    text-align: center;
+    box-shadow: 5px 5px 15px grey;
+    border-radius: 10px;
+    
+    
+
+}
+.container input{
+    margin: 10px;
+    padding: 5px;
+    border-radius: 5px;
+    border: 2px solid black;
+    display :flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    box-shadow: 5px 5px 15px grey;
+}
+.logo{
+    width: 100px;
+    height: 100px;
+    
+}
+
+.login-container{
+     height: 600px;
+    border: 2px solid black;
+    border-style: dotted;
+    margin:10px 10px 10px 10px;
+    padding:10px;
+    display :flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    background-image: url(assets/steve2.jpg) ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.login-container input{
+
+    margin: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid black;
+    display :flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    box-shadow: 5px 5px 15px grey;
+}
+.header-container{
+    padding: 10px;
+    background-color: greenyellow;
+    color: white;
+    display: flex;
+    gap: 550px;
+    justify-content: space-evenly;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+    margin-top: -20px;
+}
+.head-container{
+    height: 60px;
+    display: flex;
+    flex-direction: row;
+    justify-content:flex-start;
+    align-items: center;
+    margin-top: 20px;
+    margin-right: 20px;
+    gap:20px;
     font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 2px solid black;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: lightgray;
+
+}
+label{
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    color:antiquewhite
+}
+p{
+    color:antiquewhite
 }
 h1{
-    font-style: italic;
-    text-decoration: underline;
-}
-h2{
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    font-display: swap;
-}
-h3{
-    background-color: wheat;
-    padding: 10px;
-    border-radius: 8px;
-}
-#s1{
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    font-style: inherit;
-    font-size: 40px;
-}
-.s2{
-    font-family: 'Courier New', Courier, monospace;
-    font-weight: 900;
-    font-size: 30px;
-}
-@keyframes rotateWheel{
-    from{
-        transform: rotate(0deg);
-    }
-    to{
-        transform: rotate(360deg);
-    }
-}
-.myname{
-    text-align: center;
-    animation: rotateWheel 4s linear infinite;
+    color:antiquewhite
 }
